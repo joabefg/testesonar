@@ -19,9 +19,17 @@ Analyze "Projeto Alunos": sqp_5d17d47dc12153c0deb25ed7b3a2f9b700923d76
 Crie o arquivo .github/workflows/sonar.yml
 ## 5. Configurando o Runner no computador
 No GitHub:
-1. Entre no seu repositório.
+1. Entre no seu repositório, crie e configure se necessário.
 2. Acesse Settings.
 3. Entre em Actions → Runners.
 4. Clique em New self-hosted runner.
 5. Escolha Windows e arquitetura x64.
 6. O GitHub apresentará os comandos para baixar, configurar e iniciar o Runner.
+## 6. Responda ao iniciar o github actions
+Responda às perguntas de configuração normalmente:
+- URL do repositório: endereço do seu GitHub.
+- Token: token fornecido pelo GitHub.
+- Runner group: pressione Enter.
+- Runner name: runner-local.
+- Additional labels: pressione Enter.
+- Work folder: _work.
