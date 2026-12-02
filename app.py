@@ -5,5 +5,5 @@ def somar(a, b):
 def dividir(a, b):
     return a / b
 
-# comentário
+# comentário 02
 print(somar(10, 20))

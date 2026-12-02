@@ -33,3 +33,12 @@ Responda às perguntas de configuração normalmente:
 - Runner name: runner-local.
 - Additional labels: pressione Enter.
 - Work folder: _work.
+- anote o token: BZBFWPM4C4ZXFSHUELYYMA3LB74OA
+## 7. Cadastrando o token no GitHub
+Não coloque o token diretamente no código!
+No repositório:
+1. Acesse Settings.
+2. Entre em Secrets and variables → Actions.
+3. Clique em New repository secret.
+4. Nome: SONAR_TOKEN.
+5. Cole o token gerado no SonarQube.
