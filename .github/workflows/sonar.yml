@@ -1,0 +1,20 @@
+name: Analise de Codigo
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  analise:
+    runs-on: self-hosted
+
+    steps:
+      - name: Baixar codigo
+        uses: actions/checkout@v4
+
+      - name: Analisar com SonarQube
+        uses: SonarSource/sonarqube-scan-action@v8
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+          SONAR_HOST_URL: http://localhost:9000
